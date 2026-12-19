@@ -1,0 +1,57 @@
+body {
+    background-image: url("253332.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.08);
+    background-color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.info-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.08);
+    background-color: #ffffff;
+    
+}
+
+.btn-custom {
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-custom:active {
+    transform: scale(0.98);
+}
+
+.table-responsive {
+    border-radius: 8px;
+}
+
+.container{
+    padding: 24px 12px;
+}
+
+@media (min-width: 768px) {
+    .container {
+        padding: 100px;
+    }
+}
+
+#map {
+    height: 300px;
+    width: 100%;
+    border-radius: 8px;
+}
